@@ -28,3 +28,35 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### IntelliJ (per-user files) ###
+.idea/workspace.xml
+.idea/shelf/
+.idea/usage.statistics.xml
+.idea/dataSources.local.xml
+.idea/httpRequests/
+untitled/
+
+### Gradle ###
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### Secrets / local config ###
+.env
+.env.*
+application-local.yml
+.claude/settings.local.json
+
+### ClipMaker outputs & licensed assets ###
+workspace/
+bgm/
+fonts/
+*.mp4
+*.log
+
+### Windows ###
+Thumbs.db
+desktop.ini
